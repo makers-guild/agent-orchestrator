@@ -1,7 +1,7 @@
 # Project rules: Agent Relay
 
 ## Source of truth
-- `specs/001-agent-relay.md` is the spec. Use its IDs (US-x, AC-x, NFR-x, Q-x). `SPEC.md` is the original brief, kept for reference.
+- `specs/001-agent-relay.md` is the spec for the engine, the CLI and the dashboard as built. `specs/002-relay-control-room.md` is the spec for running Relay from the browser. It continues the IDs of spec 001, and the table at its top lists the items of spec 001 it replaces. Use their IDs (US-x, AC-x, NFR-x, Q-x). `SPEC.md` is the original brief, kept for reference.
 - `docs/PLAN.md` is the approved phase plan. `docs/RESEARCH.md` holds the verified Agent SDK and headless-CLI API notes. `docs/DECISIONS.md` is the decisions log.
 - If the spec, plan and code disagree, stop and ask. Don't choose silently.
 
